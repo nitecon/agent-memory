@@ -1,5 +1,14 @@
 # agent-memory
 
+> **Deprecated and unsupported:** agent-memory has been superseded by
+> [amux](https://github.com/nitecon/amux). All functionality worth retaining has
+> migrated to amux. This repository will no longer receive support, maintenance,
+> bug fixes, or feature development. Outstanding work and delegated requests are
+> closed without further implementation. Use amux for continued development and
+> support.
+>
+> The documentation below is retained for historical reference.
+
 Persistent OKF-native hybrid-search memory for AI coding agents. Durable SQLite
 memories are canonical structured concepts; lossless Markdown documents,
 indexes, logs, and bundles are virtual handler projections. This provides
